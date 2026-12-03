@@ -1,0 +1,362 @@
+/* =========================================
+   FINAL PAGE 3: CONTACT, MODAL & FOOTER
+   ========================================= */
+.final-section {
+  width: 100%;
+  background-color: #18120e;
+  color: var(--cream);
+}
+
+.final-eyebrow {
+  font-size: 0.72rem;
+  letter-spacing: 0.26em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 0.55rem;
+}
+
+/* Contact Information Band */
+.final-contact-band {
+  background-color: #222c1d;
+  border-top: 1px solid rgba(244, 239, 230, 0.1);
+  border-bottom: 1px solid rgba(244, 239, 230, 0.1);
+  padding: 3.5rem 1.5rem;
+}
+
+.final-contact-inner {
+  width: min(100%, 1120px);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1.4fr auto;
+  gap: 2.5rem;
+  align-items: center;
+}
+
+.contact-heading {
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: clamp(1.4rem, 2.4vw, 1.9rem);
+  color: var(--cream);
+  margin-bottom: 0.4rem;
+}
+
+.contact-note {
+  font-size: 0.78rem;
+  font-style: italic;
+  color: rgba(244, 239, 230, 0.6);
+}
+
+.contact-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem 2rem;
+}
+
+.contact-item dt {
+  font-size: 0.68rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 0.2rem;
+}
+
+.contact-item dd,
+.contact-item a {
+  font-size: 0.92rem;
+  color: var(--cream);
+  text-decoration: none;
+  transition: color 0.25s ease;
+}
+
+.contact-item a:hover,
+.contact-item a:focus-visible {
+  color: var(--gold);
+  outline: none;
+}
+
+.enquire-btn {
+  background-color: var(--gold);
+  color: #18120e;
+  border: 1px solid var(--gold);
+  padding: 0.95rem 2.2rem;
+  font-family: var(--sans);
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+.enquire-btn:hover,
+.enquire-btn:focus-visible {
+  outline: none;
+  background-color: transparent;
+  color: var(--gold);
+}
+
+/* Footer */
+.site-footer {
+  background-color: #120d0a;
+  padding: 3rem 1.5rem 2.5rem;
+  text-align: center;
+}
+
+.footer-inner {
+  width: min(100%, 1060px);
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.25rem;
+}
+
+.footer-logo {
+  font-family: var(--serif);
+  font-size: 1.15rem;
+  letter-spacing: 0.28em;
+  color: var(--gold);
+  margin-bottom: 0.25rem;
+}
+
+.footer-logo-img {
+  display: block;
+  height: 46px;
+  width: auto;
+  object-fit: contain;
+  margin: 0 auto 0.5rem;
+}
+
+.footer-tagline {
+  font-size: 0.8rem;
+  color: var(--cream-muted);
+}
+
+.footer-nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.85rem 1.5rem;
+}
+
+.footer-nav a {
+  font-size: 0.78rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--cream);
+  text-decoration: none;
+  transition: color 0.25s ease;
+}
+
+.footer-nav a:hover,
+.footer-nav a:focus-visible {
+  color: var(--gold);
+  outline: none;
+}
+
+.footer-contact {
+  font-size: 0.82rem;
+  color: var(--cream-muted);
+}
+
+.footer-copy {
+  font-size: 0.74rem;
+  color: rgba(244, 239, 230, 0.5);
+  border-top: 1px solid rgba(244, 239, 230, 0.1);
+  padding-top: 1.25rem;
+  width: 100%;
+}
+
+/* Enquiry Modal */
+.enquiry-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.25rem;
+}
+
+.enquiry-modal[hidden] {
+  display: none;
+}
+
+.modal-backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(10, 7, 5, 0.8);
+}
+
+.modal-dialog {
+  position: relative;
+  z-index: 2;
+  width: min(94vw, 520px);
+  max-height: 90vh;
+  overflow-y: auto;
+  background-color: #efe6d5;
+  color: #241912;
+  border: 1px solid rgba(138, 92, 24, 0.4);
+  padding: 2rem;
+  box-shadow: 0 28px 70px rgba(0, 0, 0, 0.75);
+}
+
+.modal-close {
+  position: absolute;
+  top: 0.85rem;
+  right: 1rem;
+  background: transparent;
+  border: none;
+  font-size: 1.6rem;
+  line-height: 1;
+  color: #241912;
+  cursor: pointer;
+}
+
+.modal-close:hover,
+.modal-close:focus-visible {
+  color: #8a5c18;
+  outline: none;
+}
+
+.modal-title {
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: 1.65rem;
+  color: #241912;
+  margin-bottom: 0.35rem;
+}
+
+.modal-subtitle {
+  font-size: 0.82rem;
+  color: rgba(36, 25, 18, 0.72);
+  margin-bottom: 1.25rem;
+}
+
+.enquiry-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.95rem;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.95rem;
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.form-field label {
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  font-weight: 600;
+  color: #3a462c;
+}
+
+.form-field input,
+.form-field select,
+.form-field textarea {
+  width: 100%;
+  padding: 0.65rem 0.75rem;
+  font-family: var(--sans);
+  font-size: 0.88rem;
+  color: #241912;
+  background-color: #faf6ee;
+  border: 1px solid rgba(36, 25, 18, 0.25);
+  border-radius: 2px;
+}
+
+.form-field input:focus,
+.form-field select:focus,
+.form-field textarea:focus {
+  outline: none;
+  border-color: #8a5c18;
+}
+
+.form-error {
+  font-size: 0.8rem;
+  color: #9b2219;
+  font-weight: 600;
+}
+
+.enquire-submit {
+  background-color: #222c1d;
+  color: #f4efe6;
+  border: 1px solid #222c1d;
+  padding: 0.85rem 1.75rem;
+  font-family: var(--sans);
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  cursor: pointer;
+  margin-top: 0.35rem;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+.enquire-submit:hover,
+.enquire-submit:focus-visible {
+  outline: none;
+  background-color: #8a5c18;
+  border-color: #8a5c18;
+}
+
+.enquiry-success {
+  padding: 1.25rem;
+  background-color: #faf6ee;
+  border-left: 3px solid #3a462c;
+}
+
+.success-title {
+  font-family: var(--serif);
+  font-size: 1.1rem;
+  color: #222c1d;
+  margin-bottom: 0.4rem;
+}
+
+.success-text {
+  font-size: 0.88rem;
+  line-height: 1.5;
+  color: #241912;
+  margin-bottom: 0.4rem;
+}
+
+.success-note {
+  font-size: 0.74rem;
+  font-style: italic;
+  color: rgba(36, 25, 18, 0.62);
+}
+
+/* =========================================
+   RESPONSIVE BREAKPOINTS
+   ========================================= */
+@media (max-width: 960px) {
+  .final-contact-inner {
+    grid-template-columns: 1fr;
+    gap: 1.75rem;
+    text-align: center;
+  }
+
+  .contact-list {
+    justify-items: center;
+  }
+}
+
+@media (max-width: 600px) {
+
+  .contact-list,
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .modal-dialog {
+    padding: 1.5rem 1.25rem;
+  }
+}

@@ -1,0 +1,307 @@
+/* =========================================
+   PAGE 3: FILL YOUR PANTRY (THREE-ZONE BANNER)
+   ========================================= */
+.pantry-section {
+  width: 100%;
+  background-color: #120d0a;
+  color: var(--cream);
+}
+
+.pantry-triptych {
+  display: grid;
+  grid-template-columns: 1.05fr 1.2fr 0.95fr;
+  min-height: 540px;
+}
+
+.pantry-zone {
+  padding: clamp(2.5rem, 4.5vw, 4rem) clamp(1.75rem, 3.5vw, 3rem);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* LEFT ZONE: Muted Olive / Forest-Green */
+.pantry-zone-left {
+  background-color: #222c1d;
+  color: #f4efe6;
+}
+
+.zone-eyebrow {
+  font-size: 0.7rem;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 0.85rem;
+}
+
+.zone-heading {
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: clamp(1.75rem, 2.8vw, 2.45rem);
+  line-height: 1.12;
+  letter-spacing: 0.04em;
+  color: #f4efe6;
+  margin-bottom: 1rem;
+}
+
+.zone-copy {
+  font-size: 0.92rem;
+  line-height: 1.6;
+  color: rgba(244, 239, 230, 0.82);
+  margin-bottom: 1.35rem;
+}
+
+.zone-benefits {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  margin-bottom: 1.75rem;
+  padding-left: 0;
+}
+
+.zone-benefits li {
+  font-size: 0.82rem;
+  letter-spacing: 0.04em;
+  color: rgba(244, 239, 230, 0.9);
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.zone-benefits li::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background-color: var(--gold);
+  flex-shrink: 0;
+}
+
+.zone-cta {
+  display: inline-block;
+  align-self: flex-start;
+  background-color: var(--gold);
+  color: #140e09;
+  text-decoration: none;
+  padding: 0.85rem 1.85rem;
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  border: 1px solid var(--gold);
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+.zone-cta:hover,
+.zone-cta:focus-visible {
+  outline: none;
+  background-color: transparent;
+  color: var(--gold);
+}
+
+/* CENTRE ZONE: Spice Showcase (assets/bg- 3.jpg) */
+.pantry-zone-center {
+  padding: 0;
+  background-color: #140e0a;
+  overflow: hidden;
+}
+
+.zone-image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 540px;
+  object-fit: cover;
+  object-position: center 40%;
+}
+
+/* RIGHT ZONE: Warm Parchment / Cream */
+.pantry-zone-right {
+  background-color: #efe6d5;
+  color: #241912;
+}
+
+.how-heading {
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: clamp(1.35rem, 2.2vw, 1.75rem);
+  letter-spacing: 0.08em;
+  color: #241912;
+  margin-bottom: 1.5rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid rgba(36, 25, 18, 0.18);
+}
+
+.how-steps {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+}
+
+.how-step {
+  display: flex;
+  align-items: baseline;
+  gap: 0.9rem;
+  padding-bottom: 0.9rem;
+  border-bottom: 1px solid rgba(36, 25, 18, 0.1);
+}
+
+.how-step:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.step-num {
+  font-family: var(--serif);
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #8a5c18;
+  flex-shrink: 0;
+}
+
+.step-text {
+  font-size: 0.92rem;
+  line-height: 1.45;
+  color: #2d2017;
+}
+
+/* =========================================
+   BOOKING SELECTION AREA
+   ========================================= */
+.pantry-booking {
+  background-color: #120d0a;
+  padding: 3.5rem 2rem 4rem;
+  border-top: 1px solid rgba(244, 239, 230, 0.08);
+}
+
+.pantry-booking-inner {
+  width: min(100%, 880px);
+  margin: 0 auto;
+}
+
+.pantry-options {
+  display: flex;
+  flex-direction: column;
+  gap: 1.35rem;
+}
+
+.pantry-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  padding-bottom: 1.25rem;
+  border-bottom: 1px solid rgba(244, 239, 230, 0.1);
+}
+
+.pantry-label {
+  font-size: 0.72rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+
+.pantry-choices {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+}
+
+.pantry-choice {
+  background: transparent;
+  color: var(--cream-muted);
+  border: 1px solid rgba(244, 239, 230, 0.22);
+  border-radius: 2px;
+  padding: 0.55rem 1.05rem;
+  font-family: var(--sans);
+  font-size: 0.84rem;
+  letter-spacing: 0.03em;
+  cursor: pointer;
+  transition: border-color 0.22s ease, color 0.22s ease, background-color 0.22s ease;
+}
+
+.pantry-choice:hover,
+.pantry-choice:focus-visible {
+  outline: none;
+  border-color: var(--gold);
+  color: var(--cream);
+}
+
+.pantry-choice.is-selected {
+  background: rgba(217, 164, 65, 0.14);
+  border-color: var(--gold);
+  color: var(--cream);
+}
+
+.pantry-cta-wrap {
+  margin-top: 1.75rem;
+}
+
+.pantry-submit {
+  background: var(--gold);
+  color: #120d0a;
+  border: 1px solid var(--gold);
+  border-radius: 2px;
+  padding: 0.95rem 2.25rem;
+  font-family: var(--sans);
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+.pantry-submit:hover,
+.pantry-submit:focus-visible {
+  outline: none;
+  background: transparent;
+  color: var(--gold);
+}
+
+.pantry-confirmation {
+  margin-top: 1.5rem;
+  border-left: 2px solid var(--gold);
+  padding: 0.75rem 0 0.75rem 1.15rem;
+}
+
+.confirm-title {
+  font-family: var(--serif);
+  font-size: 1rem;
+  letter-spacing: 0.06em;
+  color: var(--gold);
+  margin-bottom: 0.3rem;
+}
+
+.confirm-summary {
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: var(--cream);
+  margin-bottom: 0.35rem;
+}
+
+.confirm-note {
+  font-size: 0.74rem;
+  font-style: italic;
+  color: rgba(244, 239, 230, 0.56);
+}
+
+/* =========================================
+   RESPONSIVE MOBILE: LEFT -> CENTRE -> RIGHT
+   ========================================= */
+@media (max-width: 960px) {
+  .pantry-triptych {
+    grid-template-columns: 1fr;
+    min-height: auto;
+  }
+
+  .zone-image {
+    min-height: 0;
+    height: 360px;
+  }
+
+  .pantry-booking {
+    padding: 2.5rem 1.25rem 3.5rem;
+  }
+}

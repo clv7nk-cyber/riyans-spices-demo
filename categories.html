@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Explore Our Spices — Indian Spice</title>
+  <link rel="stylesheet" href="categories.css" />
+</head>
+<body>
+  <main class="category-showcase-page">
+    <section class="category-showcase" aria-label="Category Showcase">
+      <!-- Left Column: Heading, Divider & Scroll-Synchronised Dots -->
+      <div class="showcase-sidebar">
+        <h1 class="showcase-heading">EXPLORE OUR SPICES</h1>
+        <div class="showcase-divider" aria-hidden="true"></div>
+        <div class="showcase-dots" id="showcase-dots" role="tablist" aria-label="Category scroll indicators"></div>
+      </div>
+
+      <!-- Right Column: Horizontally Scrollable Category Row -->
+      <div class="showcase-track" id="showcase-track" role="region" aria-label="Spice categories">
+        <!-- Category items rendered dynamically by categories.js -->
+      </div>
+    </section>
+  </main>
+
+  <script src="categories.js"></script>
+</body>
+</html>

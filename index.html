@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Indian Spice — Western Ghats, Kerala</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="categories.css" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="sections.css" />
+  <link rel="stylesheet" href="best-sellers.css" />
+  <link rel="stylesheet" href="final.css" />
+</head>
+
+<body>
+  <main id="app" class="app">
+    <!-- PAGE 1: Opening Background Video -->
+    <section id="scene-ghats" class="scene-ghats" aria-label="Kerala Western Ghats Landscape">
+      <video class="hero-bg-video" autoplay loop muted playsinline>
+        <source src="assets/final subheading.mp4" type="video/mp4" />
+      </video>
+      <div class="hero-video-overlay" aria-hidden="true"></div>
+      <nav class="hero-nav" id="hero-nav" aria-label="Primary Navigation">
+        <button type="button" class="hero-nav-toggle" id="hero-nav-toggle" aria-expanded="false" aria-controls="hero-nav-list">MENU</button>
+        <ul class="hero-nav-list" id="hero-nav-list">
+          <li><a href="#scene-ghats">HOME</a></li>
+          <li><a href="#section-why-us">ABOUT US</a></li>
+          <li><a href="#scene-spices">OUR SPICES</a></li>
+          <li><a href="#section-recipes">RECIPES</a></li>
+          <li><a href="#section-final">CONTACT</a></li>
+        </ul>
+      </nav>
+      <div class="hero-content">
+        <img src="assets/company logo.png" alt="Company Logo" class="hero-logo-img" />
+        <p class="eyebrow">Western Ghats &bull; Kerala</p>
+        <h1 class="title">RIYAN'S</h1>
+        <p class="subtitle">From mist-draped highland estates</p>
+      </div>
+      <a href="#scene-categories" class="scroll-cue" aria-label="Scroll to categories">
+        <span class="scroll-cue-text">Scroll</span>
+        <span class="scroll-cue-line" aria-hidden="true"></span>
+      </a>
+    </section>
+
+    <!-- CATEGORY SHOWCASE: Compact Inline Strip -->
+    <section id="scene-categories" class="category-strip" aria-label="Category Showcase">
+      <div class="category-showcase">
+        <div class="showcase-sidebar">
+          <h2 class="showcase-heading">EXPLORE OUR SPICES</h2>
+          <div class="showcase-divider" aria-hidden="true"></div>
+          <button type="button" class="all-spices-btn" id="all-spices-btn">All Spices</button>
+        </div>
+
+        <div class="showcase-track" id="showcase-track" role="region" aria-label="Spice categories">
+          <!-- Category items rendered dynamically by categories.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE 2: Cinematic Product Showcase Carousel -->
+    <section id="scene-spices" class="scene-carousel" aria-label="Indian Spice Showcase">
+      <div class="carousel-bg" id="carousel-bg" aria-hidden="true"></div>
+
+      <div class="carousel-panel" id="carousel-panel">
+        <div class="panel-top">
+          <div class="brand-mark">INDIAN SPICE</div>
+          <span class="demo-badge">Illustrative Demo Content</span>
+        </div>
+
+        <div class="panel-body">
+          <!-- Left: Spice Name, Detailed Info & Origin -->
+          <div class="panel-info" id="panel-info">
+            <p class="carousel-origin anim-text" id="carousel-botanical"></p>
+            <h2 class="carousel-title anim-text" id="carousel-title"></h2>
+            <p class="carousel-desc anim-text" id="carousel-aroma"></p>
+
+            <dl class="spice-specs anim-text">
+              <div class="spec-item">
+                <dt>Origin &amp; Regions</dt>
+                <dd id="spec-origin"></dd>
+              </div>
+              <div class="spec-item">
+                <dt>Harvesting</dt>
+                <dd id="spec-harvest"></dd>
+              </div>
+              <div class="spec-item">
+                <dt>Processing</dt>
+                <dd id="spec-processing"></dd>
+              </div>
+              <div class="spec-item">
+                <dt>Culinary Uses</dt>
+                <dd id="spec-culinary"></dd>
+              </div>
+              <div class="spec-item">
+                <dt>Quality &amp; Grades</dt>
+                <dd id="spec-quality"></dd>
+              </div>
+              <div class="spec-item">
+                <dt>Sourcing &amp; Import</dt>
+                <dd id="spec-sourcing"></dd>
+              </div>
+            </dl>
+
+            <div class="carousel-actions anim-text">
+              <p class="carousel-price" id="carousel-price"></p>
+              <button class="explore-pill" id="explore-pill" type="button">Explore Spice</button>
+            </div>
+          </div>
+
+          <!-- Right: Large Circular Individual Spice Photograph -->
+          <div class="panel-visual-stage">
+            <svg class="decorative-arc" viewBox="0 0 400 400" aria-hidden="true">
+              <path d="M 320,60 A 185,185 0 1,1 75,330" fill="none" stroke="currentColor" stroke-width="1.5"
+                stroke-dasharray="6 8" />
+            </svg>
+            <div class="product-orbit" id="product-orbit">
+              <img id="carousel-main-img" class="carousel-main-img" src="" alt="" />
+            </div>
+          </div>
+        </div>
+
+        <!-- Bottom: Six Synchronized Circular Thumbnail Selectors + Next Arrow -->
+        <div class="panel-footer">
+          <div class="thumb-strip" id="thumb-strip" role="tablist" aria-label="Select a spice"></div>
+          <button class="next-arrow" id="next-arrow" type="button" aria-label="Next spice">
+            &rarr;
+          </button>
+        </div>
+
+        <!-- Empty Category State -->
+        <div class="carousel-empty" id="carousel-empty" hidden>
+          <p class="empty-category-name" id="empty-category-name"></p>
+          <p class="empty-message">More products coming soon.</p>
+          <button type="button" class="explore-pill" id="empty-view-all">View All Spices</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 1: WHY CHOOSE US? -->
+    <section id="section-why-us" class="inline-section why-section" aria-label="Why Choose Us">
+      <div class="section-inner">
+        <header class="section-head section-head-center">
+          <p class="section-eyebrow">Our Promise</p>
+          <h2 class="section-title">WHY CHOOSE US?</h2>
+          <p class="section-note">Illustrative demo claims</p>
+        </header>
+
+        <div class="why-grid">
+          <article class="why-card">
+            <span class="why-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M12 21c-4.5-3-7-7-7-11.5C5 5.8 8.1 3 12 3s7 2.8 7 6.5C19 14 16.5 18 12 21z" />
+                <path d="M12 7v9" />
+              </svg>
+            </span>
+            <h3 class="why-title">Naturally Sourced Ingredients</h3>
+            <p class="why-desc">Selected from traditional highland and coastal growing regions.</p>
+          </article>
+
+          <article class="why-card">
+            <span class="why-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <circle cx="12" cy="12" r="8" />
+                <path d="M8.5 8.5l7 7" />
+              </svg>
+            </span>
+            <h3 class="why-title">No Artificial Colours</h3>
+            <p class="why-desc">Rich natural hues preserved through careful sun-drying and curing.</p>
+          </article>
+
+          <article class="why-card">
+            <span class="why-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M12 3l7 4v5c0 4.5-3 7.8-7 9-4-1.2-7-4.5-7-9V7l7-4z" />
+                <path d="M9.5 12l1.8 1.8 3.5-3.8" />
+              </svg>
+            </span>
+            <h3 class="why-title">No Unnecessary Additives</h3>
+            <p class="why-desc">Pure, unblended botanicals and small-batch masalas with zero fillers.</p>
+          </article>
+
+          <article class="why-card">
+            <span class="why-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M12 3l2.6 5.3 5.9.8-4.3 4.1 1 5.8L12 16.3 6.8 19l1-5.8-4.3-4.1 5.9-.8L12 3z" />
+              </svg>
+            </span>
+            <h3 class="why-title">Quality You Can Trust</h3>
+            <p class="why-desc">Graded for aroma, essential oil richness, and consistent kitchen performance.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: RECIPE INSPIRATIONS -->
+    <section id="section-recipes" class="inline-section recipes-section" aria-label="Recipe Inspirations">
+      <div class="section-inner">
+        <header class="section-head section-head-left">
+          <p class="section-eyebrow">From the Kitchen</p>
+          <h2 class="section-title">RECIPE INSPIRATIONS</h2>
+        </header>
+
+        <div class="recipes-grid">
+          <article class="recipe-card">
+            <div class="recipe-media">
+              <img src="assets/recipes/kerala-fish-curry.jpg.png" alt="Kerala Fish Curry" class="recipe-img" />
+            </div>
+            <div class="recipe-body">
+              <h3 class="recipe-title">Kerala Fish Curry</h3>
+              <p class="recipe-desc">Tangy coastal curry simmered with kokum, coconut milk, and vibrant aromatics.</p>
+              <p class="recipe-spices"><strong>Spices:</strong> Fish Curry Masala, Turmeric Powder, Kashmiri Chilli
+                Powder</p>
+            </div>
+          </article>
+
+          <article class="recipe-card">
+            <div class="recipe-media">
+              <img src="assets/recipes/kerala-chicken-roast.jpg.png" alt="Kerala Chicken Roast" class="recipe-img" />
+            </div>
+            <div class="recipe-body">
+              <h3 class="recipe-title">Kerala Chicken Roast</h3>
+              <p class="recipe-desc">Slow-roasted chicken coated in caramelized onions, curry leaves, and warm spice.
+              </p>
+              <p class="recipe-spices"><strong>Spices:</strong> Chicken Masala, Black Pepper, Kerala Garam Masala</p>
+            </div>
+          </article>
+
+          <article class="recipe-card">
+            <div class="recipe-media">
+              <img src="assets/recipes/traditional-sambar.jpg.png" alt="Traditional Sambar" class="recipe-img" />
+            </div>
+            <div class="recipe-body">
+              <h3 class="recipe-title">Traditional Sambar</h3>
+              <p class="recipe-desc">Comforting lentil and vegetable stew finished with roasted spice tempering.</p>
+              <p class="recipe-spices"><strong>Spices:</strong> Sambar Masala, Turmeric Powder, Coriander Powder</p>
+            </div>
+          </article>
+
+          <article class="recipe-card">
+            <div class="recipe-media">
+              <img src="assets/recipes/kerala-meat-roast.jpg.png" alt="Kerala Meat Roast" class="recipe-img" />
+            </div>
+            <div class="recipe-body">
+              <h3 class="recipe-title">Kerala Meat Roast</h3>
+              <p class="recipe-desc">Rich, peppery Malabar-style roast with toasted coconut slices and whole spices.</p>
+              <p class="recipe-spices"><strong>Spices:</strong> Meat Masala, Black Pepper Powder, Cloves, Cinnamon</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: CUSTOMER FEEDBACK -->
+    <section id="section-feedback" class="inline-section feedback-section" aria-label="Customer Feedback">
+      <div class="section-inner">
+        <header class="section-head section-head-center">
+          <p class="section-eyebrow">Community Notes</p>
+          <h2 class="section-title">CUSTOMER FEEDBACK</h2>
+          <p class="section-note">Fictional demo testimonials</p>
+        </header>
+
+        <div class="feedback-grid">
+          <blockquote class="feedback-card">
+            <div class="feedback-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p class="feedback-quote">
+              &ldquo;The aroma of the green cardamom and black pepper fills the kitchen the moment you open the
+              jar.&rdquo;
+            </p>
+            <footer class="feedback-author">&mdash; Ananya Nair, Kochi (Demo)</footer>
+          </blockquote>
+
+          <blockquote class="feedback-card">
+            <div class="feedback-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p class="feedback-quote">
+              &ldquo;Tried the Fish Curry Masala and Kashmiri Chilli Powder—deep natural colour and balanced
+              warmth.&rdquo;
+            </p>
+            <footer class="feedback-author">&mdash; Rohan Menon, Bengaluru (Demo)</footer>
+          </blockquote>
+
+          <blockquote class="feedback-card">
+            <div class="feedback-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p class="feedback-quote">
+              &ldquo;The Kerala Essentials Combo made a thoughtful gift for friends who love cooking from
+              scratch.&rdquo;
+            </p>
+            <footer class="feedback-author">&mdash; Meera Krishnan, Chennai (Demo)</footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE 3: OUR BEST SELLERS -->
+    <section id="section-best-sellers" class="best-sellers-section" aria-label="Our Best Sellers">
+      <div class="best-sellers-inner">
+        <header class="best-sellers-header">
+          <p class="bs-eyebrow">CUSTOMER FAVOURITES</p>
+          <h2 class="bs-title">OUR BEST SELLERS.</h2>
+          <p class="bs-subtitle">The flavours that deserve a place in every kitchen.</p>
+        </header>
+
+        <div class="best-sellers-grid" id="best-sellers-grid">
+          <!-- Rendered dynamically from PRODUCTS in script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- FINAL PAGE 3: CONTACT & FOOTER -->
+    <section id="section-final" class="final-section" aria-label="Contact and Footer">
+      <!-- Contact Information & Enquiry CTA -->
+      <div class="final-contact-band">
+        <div class="final-contact-inner">
+          <div class="contact-intro">
+            <p class="final-eyebrow">Get in Touch &bull; Demo Details</p>
+            <h3 class="contact-heading">Connect With Our Spice House</h3>
+            <p class="contact-note">Illustrative demo contact details only.</p>
+          </div>
+
+          <dl class="contact-list">
+            <div class="contact-item">
+              <dt>Phone</dt>
+              <dd><a href="tel:+919876543210">+91 98765 43210</a></dd>
+            </div>
+            <div class="contact-item">
+              <dt>WhatsApp</dt>
+              <dd><a href="https://wa.me/919876543210" target="_blank" rel="noopener noreferrer">+91 98765 43210</a>
+              </dd>
+            </div>
+            <div class="contact-item">
+              <dt>Email</dt>
+              <dd><a href="mailto:hello@keralaspices.example">hello@keralaspices.example</a></dd>
+            </div>
+            <div class="contact-item">
+              <dt>Location</dt>
+              <dd>Kochi, Kerala, India</dd>
+            </div>
+          </dl>
+
+          <div class="contact-cta">
+            <button type="button" class="enquire-btn" id="enquire-open-btn">ENQUIRE NOW</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Footer -->
+      <footer class="site-footer">
+        <div class="footer-inner">
+          <div class="footer-brand">
+            <img src="assets/company logo.png" alt="Company Logo" class="footer-logo-img" />
+            <p class="footer-tagline">Single-Origin Spices &amp; Traditional Masalas &bull; Demo Showcase</p>
+          </div>
+
+          <nav class="footer-nav" aria-label="Footer Navigation">
+            <a href="#scene-ghats">Home</a>
+            <a href="#scene-categories">Categories</a>
+            <a href="#scene-spices">Spice Showcase</a>
+            <a href="#section-why-us">Why Choose Us</a>
+            <a href="#section-recipes">Recipes</a>
+            <a href="#section-feedback">Feedback</a>
+            <a href="#section-best-sellers">Best Sellers</a>
+          </nav>
+
+          <div class="footer-contact">
+            <p>+91 98765 43210 &bull; hello@keralaspices.example &bull; Kochi, Kerala, India</p>
+          </div>
+
+          <p class="footer-copy">&copy; 2026 Indian Spice (Demo Website). All rights reserved.</p>
+        </div>
+      </footer>
+    </section>
+  </main>
+
+  <!-- Enquiry Modal -->
+  <div class="enquiry-modal" id="enquiry-modal" hidden aria-hidden="true">
+    <div class="modal-backdrop" id="modal-backdrop"></div>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button type="button" class="modal-close" id="modal-close" aria-label="Close enquiry form">&times;</button>
+
+      <p class="final-eyebrow">Demo Enquiry</p>
+      <h3 class="modal-title" id="modal-title">Send an Enquiry</h3>
+      <p class="modal-subtitle">This is a demonstration form. No data is transmitted to a server.</p>
+
+      <form id="enquiry-form" class="enquiry-form" novalidate>
+        <div class="form-field">
+          <label for="inq-name">Full Name</label>
+          <input type="text" id="inq-name" name="name" required placeholder="Your full name" />
+        </div>
+
+        <div class="form-row">
+          <div class="form-field">
+            <label for="inq-phone">Phone Number</label>
+            <input type="tel" id="inq-phone" name="phone" required placeholder="+91 98765 43210" />
+          </div>
+          <div class="form-field">
+            <label for="inq-email">Email</label>
+            <input type="email" id="inq-email" name="email" required placeholder="you@example.com" />
+          </div>
+        </div>
+
+        <div class="form-field">
+          <label for="inq-type">Enquiry Type</label>
+          <select id="inq-type" name="type" required>
+            <option value="">Select an enquiry type</option>
+            <option value="Wholesale & Bulk">Wholesale &amp; Bulk</option>
+            <option value="Retail & Gifting">Retail &amp; Gifting</option>
+            <option value="Export & Sourcing">Export &amp; Sourcing</option>
+            <option value="General Question">General Question</option>
+          </select>
+        </div>
+
+        <div class="form-field">
+          <label for="inq-message">Message</label>
+          <textarea id="inq-message" name="message" rows="3" required
+            placeholder="Tell us about your spice requirements..."></textarea>
+        </div>
+
+        <p class="form-error" id="form-error" hidden></p>
+
+        <button type="submit" class="enquire-submit">Submit Enquiry</button>
+      </form>
+
+      <div class="enquiry-success" id="enquiry-success" hidden aria-live="polite">
+        <p class="success-title">Demo Enquiry Recorded</p>
+        <p class="success-text" id="success-text"></p>
+        <p class="success-note">Demo only &mdash; no backend submission was made.</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="categories.js"></script>
+  <script src="script.js"></script>
+  <script src="final.js"></script>
+</body>
+
+</html>
